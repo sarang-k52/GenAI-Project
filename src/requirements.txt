@@ -1,0 +1,11 @@
+torch>=2.1
+torchvision>=0.16
+numpy
+opencv-python-headless
+Pillow
+matplotlib
+pandas
+scikit-image
+lpips
+tqdm
+gradio>=4.0
